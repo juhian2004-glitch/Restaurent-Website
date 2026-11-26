@@ -9,7 +9,6 @@ body {
     color: white;
 }
 
-/* --- Upore Menu --- */
 nav {
     display: flex;
     justify-content: space-between;
@@ -39,7 +38,6 @@ nav ul a:hover {
     color: #ff9900;
 }
 
-/* --- Hero Section --- */
 .hero {
     display: flex;
     justify-content: space-between;
@@ -79,7 +77,6 @@ nav ul a:hover {
     color: white;
 }
 
-/* --- Gol Ghurano Chobi --- */
 .hero-img img {
     width: 480px;
     height: 480px;
@@ -89,7 +86,6 @@ nav ul a:hover {
     animation: ghurbe 20s linear infinite;
 }
 
-@keyframes ghurbe {
     from {
         transform: rotate(0deg);
     }
